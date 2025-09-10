@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="#FFFFFF"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="379dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:background="#4cd1a1"
+            android:gravity="center"
+            android:padding="20dp"
+            android:text="Bienvenido al sistema"
+            android:textColor="#333333"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/logoHeaderImageView"
+            android:layout_width="85dp"
+            android:layout_height="89dp"
+            android:contentDescription="Logo Veterinaria"
+            android:src="@drawable/veterinaria_logo" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/menuContainer"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/clientesBtn"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_margin="8dp"
+            android:background="@drawable/menu_item_bg"
+            android:contentDescription="Administración de Clientes"
+            android:scaleType="fitCenter"
+            android:src="@drawable/clientes" />
+
+        <ImageButton
+            android:id="@+id/mascotasBtn"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_margin="8dp"
+            android:background="@drawable/menu_item_bg"
+            android:contentDescription="Administración de Mascotas"
+            android:scaleType="fitCenter"
+            android:src="@drawable/mascotas" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="148dp"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/citasBtn"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_margin="8dp"
+            android:background="@drawable/menu_item_bg"
+            android:contentDescription="Agendar Citas"
+            android:scaleType="fitCenter"
+            android:src="@drawable/citas" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/logoutBtn"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="48dp"
+        android:scaleType="fitCenter"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/cerrar"
+        android:contentDescription="Cerrar sesión"/>
+
+</LinearLayout>

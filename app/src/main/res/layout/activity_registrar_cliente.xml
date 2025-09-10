@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal"
+        tools:context=".RegistrarClienteActivity">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Registrar cliente"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:gravity="center"/>
+
+            <ImageView
+                android:id="@+id/logoHeaderImageView"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/veterinaria_logo"
+                android:contentDescription="Logo Veterinaria" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/backBtn"
+            android:layout_width="102dp"
+            android:layout_height="50dp"
+            android:layout_gravity="start"
+            android:layout_marginBottom="16dp"
+            android:background="@android:color/transparent"
+            android:contentDescription="Volver"
+            android:src="@drawable/atras" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView style="@style/FormLabel"
+                android:text="Cédula" />
+            <EditText style="@style/FormInput"
+                android:id="@+id/cedulaEditText"
+                android:inputType="number" />
+
+            <TextView style="@style/FormLabel"
+                android:text="Nombre" />
+            <EditText style="@style/FormInput"
+                android:id="@+id/nombreEditText"
+                android:inputType="text" />
+
+            <TextView style="@style/FormLabel"
+                android:text="Teléfono" />
+            <EditText style="@style/FormInput"
+                android:id="@+id/telefonoEditText"
+                android:inputType="phone" />
+
+            <TextView style="@style/FormLabel"
+                android:text="Ciudad" />
+            <EditText style="@style/FormInput"
+                android:id="@+id/ciudadEditText"
+                android:inputType="text" />
+
+            <TextView style="@style/FormLabel"
+                android:text="Dirección" />
+            <EditText style="@style/FormInput"
+                android:id="@+id/direccionEditText"
+                android:inputType="text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="24dp"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/guardarBtn"
+                style="@style/ActionButton"
+                android:text="Guardar"
+                android:backgroundTint="#4CAF50"
+                android:layout_marginEnd="16dp"/>
+
+            <Button
+                android:id="@+id/cancelarBtn"
+                style="@style/ActionButton"
+                android:text="Cancelar"
+                android:backgroundTint="#F44336"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+</ScrollView>
